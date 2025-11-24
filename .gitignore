@@ -1,0 +1,1 @@
+# Python __pycache__/ *.py[cod] *$py.class *.so .Python env/ venv/ .env # IDEs .vscode/ .idea/ *.swp # OS .DS_Store .env.local # Docker docker-compose.override.yml
